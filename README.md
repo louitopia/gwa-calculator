@@ -42,4 +42,4 @@ It uses Tkinter, which comes with most Python installs. On Ubuntu or Debian, ins
 
 ## Disclaimer
 
-This is an unofficial student project. The University of Mindanao seal belongs to the university. Confirm your official GWA with the university registrar.
+This is just my personal project out of boredom. The University of Mindanao seal belongs to the university. Confirm your official GWA with the university registrar.
