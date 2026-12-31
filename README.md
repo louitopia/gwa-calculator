@@ -7,7 +7,7 @@ A desktop app that computes your General Weighted Average (GWA) at the Universit
 
 ## Features
 
-- UM maroon and gold two-panel layout with a large live GWA
+- Two-panel layout with a large live GWA
 - One-click grade buttons
 - Add and remove subjects in one click
 - Skips PE, PAHF, GPE, NSTP and CAED 500 automatically
