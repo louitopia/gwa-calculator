@@ -1,13 +1,9 @@
-<img src="um_logo.png" alt="University of Mindanao seal" width="160">
-
 # UM GWA Calculator
 
 A desktop app that computes your General Weighted Average (GWA) at the University of Mindanao.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Tkinter-b02b26)
-
-![Screenshot of the calculator with sample grades](screenshot.png)
 
 ## Features
 
