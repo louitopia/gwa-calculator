@@ -334,7 +334,7 @@ class App(tk.Tk):
             count = len(self.subjects)
             stats = (f"{count} subject{'s' if count != 1 else ''}\n"
                      f"{total_units} units  |  {total_points:.1f} points")
-            self.panel.update_score(gwa, stats, mood_for(gwa))
+            self.panel.update_score(gwa, stats, (gwa))
 
 
 if __name__ == "__main__":
