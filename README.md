@@ -2,9 +2,6 @@
 
 A desktop app that computes your General Weighted Average (GWA) at the University of Mindanao.
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
-![GUI](https://img.shields.io/badge/GUI-Tkinter-b02b26)
-
 ## Features
 
 - Two-panel layout with a large live GWA
