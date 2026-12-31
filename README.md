@@ -22,17 +22,6 @@ It uses Tkinter, which comes with most Python installs. On Ubuntu or Debian, ins
 
 `GWA = sum(grade x units) / sum(units)`
 
-## Grading scale
-
-| Percentage | Grade | Letter |
-|---|---|---|
-| 96-100 | 4.0 | A |
-| 90-95 | 3.5 | B+ |
-| 85-89 | 3.0 | B- |
-| 80-84 | 2.5 | C+ |
-| 75-79 | 2.0 | C- |
-| Below 75 | 1.0 | F |
-
 ## Disclaimer
 
 This is just my personal project out of boredom. 
