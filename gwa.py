@@ -266,6 +266,7 @@ class App(tk.Tk):
             chip.pack(side="left", padx=(0, 4))
             self.chips[value] = chip
 
+
         stepper = tk.Frame(controls, bg=LINE)
         stepper.grid(row=1, column=1, padx=20)
         button(stepper, "-", lambda: self.step(-1), LINE, INK,
